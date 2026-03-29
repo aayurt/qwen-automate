@@ -1,0 +1,322 @@
+[
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "slide-switch",
+    "id": "sidebar-toggle-button",
+    "type": null,
+    "html": "<button id=\"sidebar-toggle-button\" class=\"slide-switch\" aria-label=\"切换侧边栏\"><span role=\"img\" class=\"anticon slide-switch-icon\"><svg width=\"1em\" height="
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon slide-switch-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon slide-switch-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class=\"\"><us"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon sidebar-entry-fixed-list-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon sidebar-entry-fixed-list-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" "
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon chat-search-icon-other",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon chat-search-icon-other\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class=\""
+  },
+  {
+    "tag": "INPUT",
+    "text": "",
+    "className": "chat-search-input  ",
+    "id": "",
+    "type": null,
+    "html": "<input class=\"chat-search-input  \" placeholder=\"Search Chats\" maxlength=\"1000\" value=\"\" style=\"\">"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon sidebar-entry-list-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon sidebar-entry-list-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class="
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon sidebar-entry-list-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon sidebar-entry-list-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class="
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon project-title-right-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon project-title-right-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon project-item-icon ",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon project-item-icon \"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class=\"\"><u"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon folder-button-icon-container-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon folder-button-icon-container-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"fal"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "chat-item-drag-web-default-btn",
+    "id": "",
+    "type": null,
+    "html": "<button aria-label=\"Chat Menu\" class=\"chat-item-drag-web-default-btn\" aria-describedby=\"«rn»\"><span role=\"img\" class=\"anticon chat-item-drag-web-defau"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon chat-item-drag-web-default-btn-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon chat-item-drag-web-default-btn-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"f"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "chat-item-drag-web-default-btn",
+    "id": "",
+    "type": null,
+    "html": "<button aria-label=\"Chat Menu\" class=\"chat-item-drag-web-default-btn\" aria-describedby=\"«rs»\"><span role=\"img\" class=\"anticon chat-item-drag-web-defau"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon chat-item-drag-web-default-btn-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon chat-item-drag-web-default-btn-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"f"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "chat-item-drag-web-default-btn",
+    "id": "",
+    "type": null,
+    "html": "<button aria-label=\"Chat Menu\" class=\"chat-item-drag-web-default-btn\" aria-describedby=\"«r11»\"><span role=\"img\" class=\"anticon chat-item-drag-web-defa"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon chat-item-drag-web-default-btn-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon chat-item-drag-web-default-btn-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"f"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "chat-item-drag-web-default-btn",
+    "id": "",
+    "type": null,
+    "html": "<button aria-label=\"Chat Menu\" class=\"chat-item-drag-web-default-btn\" aria-describedby=\"«r16»\"><span role=\"img\" class=\"anticon chat-item-drag-web-defa"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon chat-item-drag-web-default-btn-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon chat-item-drag-web-default-btn-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"f"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "chat-item-drag-web-default-btn",
+    "id": "",
+    "type": null,
+    "html": "<button aria-label=\"Chat Menu\" class=\"chat-item-drag-web-default-btn\" aria-describedby=\"«r1b»\"><span role=\"img\" class=\"anticon chat-item-drag-web-defa"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon chat-item-drag-web-default-btn-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon chat-item-drag-web-default-btn-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"f"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "chat-item-drag-web-default-btn",
+    "id": "",
+    "type": null,
+    "html": "<button aria-label=\"Chat Menu\" class=\"chat-item-drag-web-default-btn\" aria-describedby=\"«r1g»\"><span role=\"img\" class=\"anticon chat-item-drag-web-defa"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon chat-item-drag-web-default-btn-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon chat-item-drag-web-default-btn-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"f"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Nepalese Bros",
+    "className": "user-menu-btn",
+    "id": "",
+    "type": null,
+    "html": "<button class=\"user-menu-btn\"><div class=\"user-menu-btn-content\"><div class=\"user-menu-btn-content-left\"><img class=\"user-img\" alt=\"User profile\" src="
+  },
+  {
+    "tag": "BUTTON",
+    "text": "?",
+    "className": "qwen-chat-btn textonly round middle circle qwen-chat-layout-help-button",
+    "id": "",
+    "type": "button",
+    "html": "<button class=\"qwen-chat-btn textonly round middle circle qwen-chat-layout-help-button\" type=\"button\" aria-describedby=\"«r6»\"><span class=\"qwen-chat-b"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "qwen-chat-layout-help-hidden",
+    "id": "show-shortcuts-button",
+    "type": null,
+    "html": "<button id=\"show-shortcuts-button\" class=\"qwen-chat-layout-help-hidden\"></button>"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon index-module__model-selector-icon___-po5j",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon index-module__model-selector-icon___-po5j\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusa"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon temporary-chat-entry-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon temporary-chat-entry-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" clas"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon scroll-down-button-icon up-button-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon scroll-down-button-icon up-button-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class=\"\"><use xlink:href=\"#ico"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon mode-select-current-mode-close",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" tabindex=\"-1\" class=\"anticon mode-select-current-mode-close\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" foc"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon mode-select-current-mode-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon mode-select-current-mode-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" "
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon selector-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon selector-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class=\"\"><use xl"
+  },
+  {
+    "tag": "INPUT",
+    "text": "",
+    "className": "",
+    "id": "filesUpload",
+    "type": "file",
+    "html": "<input id=\"filesUpload\" multiple=\"\" type=\"file\" style=\"display: none;\">"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "record-btn",
+    "id": "voice-input-button",
+    "type": "button",
+    "html": "<button id=\"voice-input-button\" class=\"record-btn\" type=\"button\" aria-label=\"Voice Input\" aria-describedby=\"«r26»\"><span role=\"img\" class=\"anticon mic"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon microphone-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon microphone-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class=\"\"><use "
+  },
+  {
+    "tag": "BUTTON",
+    "text": "",
+    "className": "ant-btn css-mncuj7 ant-btn-circle ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-icon-only ant-dropdown-trigger omni-button-content-btn",
+    "id": "",
+    "type": "button",
+    "html": "<button type=\"button\" class=\"ant-btn css-mncuj7 ant-btn-circle ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-icon-only ant-dropd"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class=\"\"><use xlink:href=\"#ico"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Use Prompt",
+    "className": "chat-recommend-video-list-item-text-box-use-btn",
+    "id": "",
+    "type": null,
+    "html": "<button class=\"chat-recommend-video-list-item-text-box-use-btn\">Use Prompt</button>"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Use Prompt",
+    "className": "chat-recommend-video-list-item-text-box-use-btn",
+    "id": "",
+    "type": null,
+    "html": "<button class=\"chat-recommend-video-list-item-text-box-use-btn\">Use Prompt</button>"
+  },
+  {
+    "tag": "SPAN",
+    "text": "",
+    "className": "anticon explore-more-icon",
+    "id": "",
+    "type": null,
+    "html": "<span role=\"img\" class=\"anticon explore-more-icon\"><svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\" class=\"\"><us"
+  }
+]

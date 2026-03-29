@@ -1,0 +1,5 @@
+const email1 = "gofepen237@izkat.com"
+const password1 = "Nepal@123"
+const email2 = "sw7lj@sharebot.net"
+const email3 = "k5mac@sharebot.net"
+const email4 = "jsfb7@sharebot.net"

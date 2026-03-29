@@ -1,0 +1,2 @@
+file 'outputs/final_merged_video_copy.mp4'
+file 'outputs/final_merged_video.mp4'
